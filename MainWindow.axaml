@@ -6,6 +6,7 @@
         mc:Ignorable="d" d:DesignWidth="1024" d:DesignHeight="768"
         x:Class="AVACastle.MainWindow"
         Title="AVACastle"
+        Icon="/Assets/AppIcon.ico"
         Width="1024" Height="768"
         WindowStartupLocation="CenterScreen"
         Background="Black">

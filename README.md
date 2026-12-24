@@ -61,12 +61,23 @@ every push to `main`. Each download is one self-contained executable: no .NET in
 needed.
 
 ```bash
-tar -xzf AVACastle-linux-arm64.tar.gz     # or linux-x64, linux-arm, osx-arm64, osx-x64
+tar -xzf AVACastle-linux-arm64.tar.gz     # or linux-x64, linux-arm
 ./AVACastle
 ```
 
-On Windows, unzip `AVACastle-win-x64.zip` (or `-win-arm64`) and run `AVACastle.exe`. On macOS, if
-Gatekeeper refuses to open it, run `xattr -d com.apple.quarantine AVACastle` once.
+- **Windows**: unzip `AVACastle-win-x64.zip` (or `-win-arm64`, `-win-x86`) and run `AVACastle.exe`.
+- **macOS**: untar `AVACastle-osx-arm64.tar.gz` (Apple silicon) or `-osx-x64` (Intel) and open `AVACastle.app`. It isn't
+  signed with an Apple developer ID, so the first time macOS won't open it: choose **Done**, then open
+  **System Settings › Privacy & Security**, scroll down to the note about AVACastle and click **Open Anyway**. If macOS
+  says instead that the app "is damaged and can't be opened", clear the download mark once in Terminal, in the
+  folder the app is in, then open it:
+  ```bash
+  xattr -dr com.apple.quarantine AVACastle.app
+  ```
+- **Linux**: untar and run `./AVACastle`. To put it in the app launcher with its icon, run
+  `./AVACastle install-desktop` once (`uninstall-desktop` takes it out; after moving the game, install again).
+
+`AVACastle --version` prints the version and exits.
 
 ### Linux: sound and gamepads
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVACastle's icon: three spinning rings of shield segments, each with a breach blasted in it, round a
+       glowing core, and a small arrowhead ship firing at it from the corner, on a deep-space tile. The source of
+       AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it. AppIcon-small.svg is the
+       same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141030"/>
+      <stop offset="1" stop-color="#04040c"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#fff2a0"/>
+      <stop offset="1" stop-color="#ff7a20" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#panel)"/>
+  <!-- a few stars -->
+  <g fill="#c8d0ff" fill-opacity="0.7">
+    <circle cx="40" cy="44" r="1.8"/><circle cx="214" cy="38" r="1.5"/><circle cx="222" cy="200" r="1.8"/>
+    <circle cx="30" cy="132" r="1.3"/><circle cx="128" cy="24" r="1.3"/>
+  </g>
+  <!-- the rings: segments with a soft glow, each with a gap -->
+  <g fill="none" stroke-linecap="butt">
+    <path d="M47.2 98.6 A86 86 0 1 1 53.5 171.0" stroke="#ff2a88" stroke-opacity="0.35" stroke-width="21" stroke-dasharray="38.73 6.30"/>
+    <path d="M47.2 98.6 A86 86 0 1 1 53.5 171.0" stroke="#ff5aa8" stroke-width="11" stroke-dasharray="38.73 6.30"/>
+    <path d="M189.8 111.4 A64 64 0 1 1 160.0 72.6" stroke="#ff8a10" stroke-opacity="0.35" stroke-width="20" stroke-dasharray="34.58 5.63"/>
+    <path d="M189.8 111.4 A64 64 0 1 1 160.0 72.6" stroke="#ffb43a" stroke-width="10" stroke-dasharray="34.58 5.63"/>
+    <path d="M124.3 170.8 A43 43 0 1 1 160.9 155.6" stroke="#10a8ff" stroke-opacity="0.35" stroke-width="19" stroke-dasharray="29.04 4.73"/>
+    <path d="M124.3 170.8 A43 43 0 1 1 160.9 155.6" stroke="#4ae0ff" stroke-width="9" stroke-dasharray="29.04 4.73"/>
+  </g>
+  <!-- the core -->
+  <circle cx="128" cy="128" r="26" fill="url(#core)"/>
+  <circle cx="128" cy="128" r="10" fill="#ffffff"/>
+  <!-- the shot, through the outer ring's gap -->
+  <path d="M74 182 L94 162" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <!-- the ship: an arrowhead pointing at the core -->
+  <path d="M67 189 L51 224 L48 208 L32 205 Z" fill="#e8f4ff" stroke="#04040c" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#6a5ab0" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
